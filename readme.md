@@ -2,6 +2,10 @@
 
 ### Install python 3.11 using uv
 
+```bash
+uv python install 3.11
+```
+
 ### create new venv
 
 ```bash
